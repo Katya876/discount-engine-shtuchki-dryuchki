@@ -1,0 +1,6 @@
+{
+  "files.encoding": "utf8",
+  "python.testing.unittestEnabled": true,
+  "python.testing.unittestArgs": ["-s", "tests", "-p", "test_*.py"],
+  "python.testing.pytestEnabled": false
+}
